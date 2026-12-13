@@ -2,6 +2,8 @@
 
 # Adventure Seed
 
+**[Play in your browser](https://mitchell-d00.github.io/Adventure-Seed/)**
+
 A roguelike in a single HTML file. Pick a setting, a people and a calling, then
 cross a galaxy grown from a seed to kill the Hollow King at its centre. Death is
 permanent.
@@ -9,10 +11,6 @@ permanent.
 ## Play
 
 Open `index.html` in any browser. There is nothing to install or build.
-
-To put it online, turn on GitHub Pages for this repository (Settings → Pages →
-deploy from the `main` branch, root folder). The game will be served at
-`https://<your-username>.github.io/<repo-name>/`.
 
 The game saves in the browser whenever you change maps or close the tab. A save
 is deleted when the character dies or wins.
